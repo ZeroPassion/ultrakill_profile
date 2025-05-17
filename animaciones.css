@@ -1,0 +1,36 @@
+:root {
+  --chars: 23ch;
+}
+
+@keyframes escribir {
+  from {
+    width: 0ch;
+  }
+  to {
+    width: var(--chars);
+  }
+}
+@keyframes deslizar {
+  to {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+}
+@keyframes desaparecer {
+  to {
+    opacity: 0;
+    display: hidden;
+  }
+}
+.deslizar {
+  animation: deslizar 2s forwards;
+}
+.escribir {
+  animation: escribir 2s forwards;
+}
+.hidden {
+  visibility: hidden;
+}
+.desaparecer {
+  animation: desaparecer 2s forwards;
+}

@@ -1,0 +1,28 @@
+---
+import "../styles/global.css";
+import IntroAnimation from "../components/IntroAnimation.jsx";
+import Perfil from "../components/Perfil.jsx";
+import { Image  } from "astro:assets";
+import background from "../assets/img/background.webp"
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="darkreader-lock">
+    <title>ZeroPasssion's Profile</title>
+  </head>
+  <body class="relative min-h-screen flex flex-col items-center justify-center overflow-hidden">
+    <IntroAnimation client:load/>
+     <Image
+      src={background}
+      alt="Imagen de fondo"
+      class="absolute inset-0 w-full h-full object-cover -z-10"
+      width={1920}
+      height={1080}
+    />
+    <Perfil client:load/>
+  </body>
+</html>

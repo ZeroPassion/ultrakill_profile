@@ -10,25 +10,35 @@ import {
   PanelRightOpen,
 } from "lucide-react";
 
+// Assets images
+import ROBOT from "../assets/img/portraits/ROBOT.png";
+import ROSSO from "../assets/img/portraits/ROSSO.jpg";
+import WAR from "../assets/img/portraits/WAR.jpg";
+
+// Assets Songs
+import ROBOT_SONG from "../assets/songs/LIGHT.m4a";
+import ROSSO_SONG from "../assets/songs/ROSSO.m4a";
+import WAR_SONG from "../assets/songs/WAR.m4a";
+
 function MusicPlayer() {
   const themes = [
     {
-      src: "/src/assets/img/portraits/ROBOT.png",
+      src: ROBOT,
       title: "Do Robots Sleep of Electrical Sheep?",
       author: "Hakita",
-      song: "/src/assets/songs/LIGHT.m4a",
+      song: ROBOT_SONG,
     },
     {
-      src: "/src/assets/img/portraits/ROSSO.jpg",
+      src: ROSSO,
       title: "Tenebre Rosso Sangue",
       author: "Instrumental: Hakita | Cover: Muses Mires",
-      song: "/src/assets/songs/ROSSO.m4a",
+      song: ROSSO_SONG,
     },
     {
-      src: "/src/assets/img/portraits/WAR.jpg",
+      src: WAR,
       title: "War Without Reason",
       author: "Instrumental: Hakita | Cover: Eggs Toast.",
-      song: "/src/assets/songs/WAR.m4a",
+      song: WAR_SONG,
     },
   ];
 
@@ -36,7 +46,7 @@ function MusicPlayer() {
   const [isPlaying, setIsPlaying] = useState(false);
   const [currentTrack, setCurrentTrack] = useState(themes[0]);
   const [trackProgress, setTrackProgress] = useState(0);
-  const [isOpen, setIsOpen] = useState(true);
+  const [isOpen, setIsOpen] = useState(false);
   const [isDragging, setIsDragging] = useState(false);
   //   References
 

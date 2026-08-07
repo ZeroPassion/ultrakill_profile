@@ -1,5 +1,6 @@
 import SmileOSButton from "./SmileOSButton.jsx";
 import SmileOSWindow from "./SmileOSWindow.jsx";
+import PfpPicture from "../assets/img/pfp.png"
 
 function Perfil() {
   return (
@@ -16,7 +17,7 @@ function Perfil() {
           {/* Imagen de perfil */}
           <div className="mb-3 flex justify-center align-center">
             <img
-              src="/src/assets/img/pfp.png"
+              src={PfpPicture.src}
               alt="Foto de perfil"
               className="size-65 rounded-full border-10 border-black"
             />

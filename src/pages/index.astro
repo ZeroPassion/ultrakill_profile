@@ -2,6 +2,8 @@
 import "../styles/global.css";
 import IntroAnimation from "../components/IntroAnimation.jsx";
 import Perfil from "../components/Perfil.jsx";
+import { Image  } from "astro:assets";
+import background from "../assets/img/background.webp"
 ---
 
 <!doctype html>
@@ -11,8 +13,15 @@ import Perfil from "../components/Perfil.jsx";
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>ZeroPasssion's Profile</title>
   </head>
-  <body class="bg-[url('../assets/img/background.webp')] bg-cover">
-    <!-- <IntroAnimation client:load/> -->
+  <body class="relative min-h-screen flex items-center justify-center overflow-hidden">
+    <IntroAnimation client:load/>
+     <Image
+      src={background}
+      alt="Imagen de fondo"
+      class="absolute inset-0 w-full h-full object-cover -z-10"
+      width={1920}
+      height={1080}
+    />
     <Perfil />
   </body>
 </html>

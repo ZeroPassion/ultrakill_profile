@@ -2,6 +2,7 @@
 import "../styles/global.css";
 import IntroAnimation from "../components/IntroAnimation.jsx";
 import Perfil from "../components/Perfil.jsx";
+import MusicPlayer from "../components/MusicPlayer";
 import { Image  } from "astro:assets";
 import background from "../assets/img/background.webp"
 ---
@@ -11,10 +12,11 @@ import background from "../assets/img/background.webp"
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="darkreader-lock">
     <title>ZeroPasssion's Profile</title>
   </head>
-  <body class="relative min-h-screen flex items-center justify-center overflow-hidden">
-    <IntroAnimation client:load/>
+  <body class="relative min-h-screen flex flex-col items-center justify-center overflow-hidden">
+    <!-- <IntroAnimation client:load/> -->
      <Image
       src={background}
       alt="Imagen de fondo"
@@ -22,6 +24,7 @@ import background from "../assets/img/background.webp"
       width={1920}
       height={1080}
     />
-    <Perfil />
+    <MusicPlayer client:load/>
+    <Perfil client:load/>
   </body>
 </html>

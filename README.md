@@ -1,1 +1,0 @@
-# Solo un repositorio para ser desplegado en un subdominio.

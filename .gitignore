@@ -1,0 +1,28 @@
+# build output
+dist/
+.output/
+
+# dependencias
+node_modules/
+
+# generado por Astro
+.astro/
+
+# variables de entorno (nunca subas esto, puede tener API keys/secrets)
+.env
+.env.production
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# editor / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+
+# cache
+.cache/

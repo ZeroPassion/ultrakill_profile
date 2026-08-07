@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+::-webkit-scrollbar{
+    display: none;
+}
+
+html{
+    scrollbar-width: none;
+}
+
+@theme {
+    --color-blood: #ff2e2e;
+    --os-font: consolas
+}
